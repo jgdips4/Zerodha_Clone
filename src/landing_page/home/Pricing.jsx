@@ -13,17 +13,17 @@ function Pricing() {
                 <div className="col-1"></div>
                 <div className="col-7">
                    <div className="row">
-                    <div className="col-4 ">
-                        <img style={{width:"99%"}} src="media/pricing-eq.svg" alt="pricing-eq" />
-                        <p className="mb-0 ms-3" > Free account opening</p>
+                    <div className="col-4">
+                        <span><img style={{width:"99%"}} src="media/pricing-eq.svg" alt="pricing-eq" /></span>
+                        <p className="m-0 p-0 text-start" style={{fontSize:'12px', whiteSpace:"nowrap"}} > Free account opening</p>
                     </div>
-                    <div className="col-4 ">
-                        <img style={{width:"99%"}} src="media/pricing-eq.svg" alt="pricing-eq" />
-                        <p className="mb-0 ms-3"> Free equity delivery and direct mutual funds</p>
+                    <div className="col-4">
+                        <span><img style={{width:"99%"}} src="media/pricing-eq.svg" alt="pricing-eq" /></span>
+                        <p className="m-0 p-0" style={{fontSize:'12px',whiteSpace:"nowrap"}}> Free equity delivery <br></br>and direct mutual funds</p>
                     </div>
-                    <div className="col-4 ">
-                        <img style={{width:"99%"}} src="media/other-trades.svg" alt="pricing-eq" />
-                        <p className="mb-0 ms-3 fs-6">  Intraday and F&O</p>
+                    <div className="col-4">
+                        <span><img style={{width:"99%"}} src="media/other-trades.svg" alt="pricing-eq" /></span>
+                        <p className="m-0 p-0" style={{fontSize:'12px', whiteSpace:"nowrap"}}>Intraday and F&O</p>
                     </div>
                    </div>
                 </div>

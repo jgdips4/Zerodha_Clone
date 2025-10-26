@@ -6,8 +6,8 @@ function Footer() {
       className="container-fluid mt-5 "
       style={{ backgroundColor: "#f4f1f1ff" }}
     >
-      <div className="row">
-        <div className="col-4">
+      <div className="row mt-5">
+        <div className="col-4 mt-4">
           <img style={{ width: "40%" }} src="media/logo.svg" alt="logo" />
           <p className="fs-6 text-muted mb-0">
             © 2010 - 2025, Zerodha Broking Ltd.
@@ -26,7 +26,7 @@ function Footer() {
             <i className="fa-brands fa-telegram mx-2 text-muted"></i>
           </div>
         </div>
-        <div className="col-2">
+        <div className="col-2 mt-4">
           <ul className="list-unstyled">
             <li typeof="none">
               <h6>Account</h6>
@@ -106,7 +106,7 @@ function Footer() {
             </li>
           </ul>
         </div>
-        <div className="col-2">
+        <div className="col-2 mt-4">
           <ul className="list-unstyled">
             <li typeof="none">
               <h6>Support</h6>
@@ -186,7 +186,7 @@ function Footer() {
             </li>
           </ul>
         </div>
-        <div className="col-2">
+        <div className="col-2 mt-4">
           <ul className="list-unstyled">
             <li typeof="none">
               <h6>Company</h6>
@@ -257,7 +257,7 @@ function Footer() {
             </li>
           </ul>
         </div>
-        <div className="col-2">
+        <div className="col-2 mt-4">
           <ul className="list-unstyled">
             <li typeof="none">
               <h6>Quick links</h6>
@@ -338,7 +338,7 @@ function Footer() {
           </ul>
         </div>
       </div>
-      <div className="row text-small text-muted" style={{fontSize:"8px"}}>
+      <div className="row text-small text-muted mt-4" style={{fontSize:"8px"}}>
         <p>
           Zerodha Broking Ltd.: Member of NSE, BSE​ &​ MCX – SEBI Registration
           no.: INZ000031633 CDSL/NSDL: Depository services through Zerodha
